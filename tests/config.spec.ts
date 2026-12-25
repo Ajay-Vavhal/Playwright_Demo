@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 
-test.describe.only('Test Suite', () => { 
+test.describe('Test Suite', () => { 
 test.beforeAll('Executing before all tests', async () => {
     console.log('Executing before all tests');
 })
